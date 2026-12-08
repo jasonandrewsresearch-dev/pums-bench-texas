@@ -1,0 +1,12 @@
+# Python environment
+.venv/
+__pycache__/
+# Raw Census data (downloaded by download_data.py; too large for git)
+data/
+# Kaggle download artifacts / rules pages
+comp/*.zip
+comp/pages.*
+# Credentials (never commit)
+kaggle.json
+access_token
+*.token
